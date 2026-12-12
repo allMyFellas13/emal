@@ -600,6 +600,15 @@ html.cm-on{overflow:hidden}
 .btn-badge,.btn.light .btn-badge{border:1px solid var(--ink)}
 .opt.sel,.chan button.sel{background:#fff;border-color:#fff;color:var(--ink)}
 .q-bar i{background:#fff}
+/* путь пациента: ниже, заголовок под номером, закрытые плашки почти квадратные */
+@media (min-width:1024px){
+  .path{height:18rem}
+  .pp.on{flex-grow:2.6}
+  .pp.on .pp-head{padding-bottom:0}
+  .pp-body{margin-top:1.25rem}
+  .pp-body ul{padding-bottom:1.25rem}
+}
+@media (min-width:1024px) and (max-width:1279px){.path{height:19.5rem}.pp.on{flex-grow:4}}
 /* дети: текст выше, заголовок крупнее */
 @media (min-width:1024px){
   .kids-txt{justify-content:center}
