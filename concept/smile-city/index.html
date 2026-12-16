@@ -11,7 +11,7 @@
 @font-face{font-family:"Montserrat";font-style:normal;font-weight:300 800;font-display:swap;src:url(../fonts/montserrat-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:"Montserrat";font-style:normal;font-weight:300 800;font-display:swap;src:url(../fonts/montserrat-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
-  --bg:#fff; --soft:#F1F3F9; --line:#DEE2F0; --mute:#6B6B6B; --ink:#111111; --text:#2B2B2B; --dark:#2E3D8F; --dark2:#26337A; --dlead:#B3B3B3; --dline:rgba(255,255,255,.2);
+  --bg:#FBF8F3; --soft:#F3EDE4; --line:#E6DDD0; --mute:#6B6B6B; --ink:#111111; --text:#2B2B2B; --dark:#2E3D8F; --dark2:#26337A; --dlead:#B3B3B3; --dline:rgba(255,255,255,.2);
   --acc:#2E3D8F; --acc2:#24317A; --stk:#FFFFFF; --ease:cubic-bezier(.22,.61,.36,1);
   --r:0.75rem; --pad:1.25rem; --max:72.5rem;
 }
@@ -360,7 +360,7 @@ h2{font-size:1.625rem;margin-bottom:0.75rem}
 }
 /* ===== этап 2: цвет (палитра C) ===== */
 h1{font-weight:800}
-.hdr{background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(1.4) blur(0.75rem);backdrop-filter:saturate(1.4) blur(0.75rem)}
+.hdr{background:rgba(251,248,243,.92);-webkit-backdrop-filter:saturate(1.4) blur(0.75rem);backdrop-filter:saturate(1.4) blur(0.75rem)}
 .ico{transition:border-color .2s,color .2s}.ico:hover{border-color:var(--acc);color:var(--acc)}
 .btn{background:var(--acc);box-shadow:0 0.375rem 1.125rem rgba(46,61,143,.22);transition:transform .2s var(--ease),background .2s,box-shadow .2s}
 .btn:hover{background:var(--acc2);transform:translateY(-1px);box-shadow:0 0.625rem 1.5rem rgba(46,61,143,.3)}
@@ -372,9 +372,9 @@ h1{font-weight:800}
 .btn.ghost:hover{background:var(--acc);color:#fff}
 .hero-cta .ico{border-color:var(--acc);color:var(--acc)}
 .anchors svg,.list svg,.cols svg{color:var(--acc)}
-.hero-doc{background:radial-gradient(120% 90% at 50% 100%,#D9DEEF 0%,#F1F3F9 62%)}
+.hero-doc{background:radial-gradient(120% 90% at 50% 100%,#E9DDCB 0%,#F3EDE4 62%)}
 .gal figcaption,.rev p,.ftr p,.ftr a{color:var(--text)}
-.svc-card{background:#fff}
+.svc-card{background:var(--soft)}
 .svc-card:hover{border-color:var(--acc);box-shadow:0 0.875rem 2rem rgba(20,28,75,.1)}
 .svc-card .price svg{color:var(--acc)}
 .svc-card:focus-visible{outline-color:var(--acc)}
@@ -408,7 +408,7 @@ h1{font-weight:800}
 .faq summary{transition:color .2s}.faq summary:hover{color:var(--acc)}
 .faq summary::after{background:linear-gradient(var(--acc),var(--acc)) center/0.875rem 2px no-repeat,linear-gradient(var(--acc),var(--acc)) center/2px 0.875rem no-repeat}
 .ftr a:hover{color:var(--acc)}
-.map{background:#DEE2F0}.legal{border-top-color:var(--line)}
+.map{background:#E6DDD0}.legal{border-top-color:var(--line)}
 .fab-main{background:var(--acc);box-shadow:0 0.5rem 1.375rem rgba(46,61,143,.35)}
 
 /* телефон: заголовок, фото, потом преимущества и кнопка */
@@ -489,7 +489,7 @@ h1{font-weight:800}
   .demo-note{margin-top:1.25rem}
 }
 .chan2{grid-template-columns:repeat(2,1fr)}
-.ph.mono{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#F1F3F9,#DEE2F0);color:var(--acc)}
+.ph.mono{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#F3EDE4,#E6DDD0);color:var(--acc)}
 .ph.mono span{font-size:4rem;font-weight:800;line-height:1}
 .ph.mono small{font-size:.75rem;color:var(--mute)}
 .plan-doc td:last-child,.plan-doc th:last-child{text-align:right}
@@ -498,11 +498,11 @@ h1{font-weight:800}
 .svc .svc-card .what{font-size:0.875rem}
 .svc .svc-card .price{margin-top:0.875rem}
 .svc .svc-card .ph{position:absolute;inset:0;height:auto;aspect-ratio:auto;margin:0;z-index:-1;border-radius:0}
-.svc .svc-card .ph img{position:relative;z-index:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(1.08)}
-.svc .svc-card .ph::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(to top,rgba(0,0,0,.8) 0%,rgba(0,0,0,.38) 45%,rgba(0,0,0,.05) 100%)}
+.svc .svc-card .ph img{position:relative;z-index:0;width:100%;height:100%;object-fit:cover;filter:none}
+.svc .svc-card .ph::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.34) 45%,rgba(0,0,0,0) 100%)}
 .svc .svc-card.photo,.svc .svc-card.photo .what,.svc .svc-card.photo .price svg{color:#fff}
 .svc .svc-card.photo .what{opacity:.82}
-.svc .svc-card.plain{background:#fff;box-shadow:inset 0 0 0 1px #E3E3E3}.svc .svc-card.plain:hover{box-shadow:inset 0 0 0 1px #E3E3E3,0 0.875rem 2rem rgba(20,28,75,.14)}
+.svc .svc-card.plain{background:#FFFDFA;box-shadow:inset 0 0 0 1px var(--line)}.svc .svc-card.plain:hover{box-shadow:0 0.875rem 2rem rgba(60,40,20,.12)}
 .svc .svc-card:hover{transform:translateY(-0.1875rem);box-shadow:0 0.875rem 2rem rgba(20,28,75,.14)}
 @media (min-width:1024px){.svc .svc-card{min-height:17rem;padding:1.75rem}.svc .svc-card h3{font-size:1.5rem}.svc .svc-card .what{font-size:0.9375rem}}
 .hero .hero-doc img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
@@ -522,7 +522,7 @@ a.doc{display:block;color:inherit}
 .doc .more svg{width:1rem;height:1rem;transition:transform .25s}
 a.doc:hover .more svg{transform:translateX(0.25rem)}
 a.doc .ph{overflow:hidden}a.doc .ph img{transition:transform .4s ease}a.doc:hover .ph img{transform:scale(1.03)}
-.ph.mono{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#F1F3F9,#DEE2F0);color:var(--acc)}
+.ph.mono{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#F3EDE4,#E6DDD0);color:var(--acc)}
 .ph.mono span{font-size:3.5rem;font-weight:800;line-height:1;letter-spacing:-0.02em}
 .ph.mono small{font-size:.75rem;color:var(--mute)}
 .drp-bar{border-bottom:1px solid var(--line)}
@@ -786,7 +786,7 @@ html.cm-on{overflow:hidden}
       <h2>Сначала диагностика и план, потом лечение</h2>
     </div>
     <div class="path" id="path">
-      <div class="pp on"><button class="pp-head" type="button"><span class="pp-n">1</span><span class="pp-t">Заявка</span></button><div class="pp-body"><h3>Пишете в WhatsApp</h3><p>Подберём удобное время консультации</p><ul><li>Пн-Сб 9:00-18:00, воскресенье выходной</li><li>Кабанбай батыра, 48, 3 этаж, кабинет 3</li></ul></div></div>
+      <div class="pp on"><button class="pp-head" type="button"><span class="pp-n">1</span><span class="pp-t">Заявка</span></button><div class="pp-body"><h3>Пишете в WhatsApp</h3><p>Подберём удобное время консультации</p><ul><li>Ежедневно 9:00-20:00</li><li>Чингиз Айтматов, 40</li></ul></div></div>
       <div class="pp"><button class="pp-head" type="button"><span class="pp-n">2</span><span class="pp-t">Консультация</span></button><div class="pp-body"><h3>Консультация врача</h3><p>Врач смотрит зубы и говорит, что нужно сделать</p><ul><li>Консультация 6 000 ₸</li><li>Диагностическое сканирование 35 500 ₸</li><li>Цифровая стоматология</li></ul></div></div>
       <div class="pp"><button class="pp-head" type="button"><span class="pp-n">3</span><span class="pp-t">План лечения</span></button><div class="pp-body"><h3>План лечения с суммой</h3><p>Стоимость считаем по плану: у каждого случая своя</p><ul><li>Каждый этап расписан отдельно</li><li>Сумму знаете до начала лечения</li></ul></div></div>
       <div class="pp"><button class="pp-head" type="button"><span class="pp-n">4</span><span class="pp-t">Решаете</span></button><div class="pp-body"><h3>Решаете, с чего начать</h3><p>Лечиться можно этапами</p><ul><li>Начнём с самого важного</li><li>Вопросы врачу можно задать в WhatsApp</li></ul></div></div>
@@ -799,7 +799,7 @@ html.cm-on{overflow:hidden}
 <section id="services" style="background:var(--soft)">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Консультация 6 000 ₸. Сложные работы считаем по плану</h2>
+      <h2>Консультация бесплатно. Сложные работы считаем по плану</h2>
       <p class="lead">Сумму за виниры, импланты и лечение врач пишет в плане после диагностики. Можно этапами</p>
     </div>
     <div class="svc">
@@ -968,7 +968,7 @@ html.cm-on{overflow:hidden}
   <div class="wrap">
     <div class="sec-head center"><h2>Вопросы и ответы</h2></div>
     <div class="faq">
-      <details><summary>Сколько стоит консультация?</summary><p>6 000 ₸. Приём 3 000 ₸</p></details>
+      <details><summary>Сколько стоит консультация?</summary><p>Консультация бесплатно</p></details>
       <details><summary>Почему не называете цену сразу?</summary><p>Сумма зависит от снимка и случая. После диагностики врач пишет план лечения с суммой</p></details>
       <details><summary>Можно лечиться этапами?</summary><p>Да. Начнём с самого важного, остальное по плану</p></details>
       <details><summary>Делаете виниры и импланты?</summary><p>Да. Виниры, имплантация, хирургия, ортодонтия. Стоимость по плану лечения</p></details>
